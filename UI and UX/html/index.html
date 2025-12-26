@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyKaroBC | Home</title>
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+
+<body>
+   <div class="container" id="container">
+    <div class="logo">
+        <img src="../Assets/images/logo.png" alt="">
+    </div>
+    <div class="texts">
+        <h1>Track Current Scoloarships</h1>
+        <h2>Website is here to help you</h2>
+    </div>
+    <div class="sliderBtn" id="sliderBtn">
+        <img src="../Assets/images/sidebar-icon.png" alt="">
+    </div>
+    <div class="slider" id="slider">
+        <a href="login.html">Student</a>
+        <a href="login.html">Admin</a>
+    </div>
+
+
+   </div>
+</body>
+<script>
+    const container = document.getElementById("container")
+    const sliderBtn = document.getElementById("sliderBtn")
+    const slider = document.getElementById("slider")
+    let sliderView = false;
+    slider.style.display = "none"
+
+    sliderBtn.addEventListener("click",async(e)=>{
+        e.preventDefault();
+        if(sliderView == false){
+            sliderView = true;
+            await slider.classList.remove("slideAnimationout");
+            await slider.classList.add("slideAnimationin");
+            slider.style.display = "flex"
+        }else{
+            sliderView = false;
+            await slider.classList.remove("slideAnimationin");
+            await slider.classList.add("slideAnimationout");
+            slider.style.display = "none"
+        }
+    })
+</script>
+</html>

@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 100wh;
+    height: 100vh;
+    background: linear-gradient(to right, #1e0071, rgba(0, 0, 118, 0.57));
+    display: flex;
+}
+
+.left {
+    width: 50vw;
+    color: white;
+    padding: 20px;
+}
+
+.details {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.details img {
+    width: 85px;
+    height: 80px;
+    border-radius: 100%;
+}
+
+.addScolarship {
+    margin-top: 20px;
+    justify-self: center;
+    border-radius: 20px;
+    width: 650px;
+    height: 500px;
+    background-color: rgba(91, 0, 177, 0.23);
+    box-shadow: 5px 5px 5px black;
+}
+
+.addScolarship form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.addScolarship form label {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+}
+
+.addScolarship form label {
+    margin-top: 20px;
+}
+
+#titleId {
+    padding: 10px 150px;
+    outline: none;
+    border-radius: 10px;
+    border: none;
+}
+
+#scolarshipdetails {
+    width: 470px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    height: 200px;
+    padding: 10px;
+}
+
+#deadlineId {
+    transform: translateX(-180px);
+}
+
+#deadline {
+    border-radius: 5px;
+    border: none;
+}
+
+.addBtn img {
+    width: 50px;
+    position: absolute;
+    bottom: 105px;
+    left: 560px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.addBtn img:active {
+    transform: scale(0.85);
+}
+
+.addBtn img:hover {
+    filter: opacity(0.5);
+}
+
+
+
+/* ----------------------right------------- */
+
+
+.right {
+    margin-right: 20px;
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.scoloarshipsbox {
+    margin-top: 20px;
+    justify-self: center;
+    border-radius: 20px;
+    width: 650px;
+    height: 500px;
+    background-color: rgba(91, 0, 177, 0.23);
+    box-shadow: -5px -5px  5px black;
+    overflow-y: scroll;
+}
+
+.scoloarship{
+    background-color: rgba(0, 0, 0, 0.581);
+    color: white;
+    padding: 30px;
+    height: 100px;
+    margin: 10px;
+    border-radius: 10px;
+    position: relative;
+}
+.removeBtn{
+    background-color: red;
+    width: 100px;
+    text-align: center;
+    padding: 2px;
+    width: 50px;
+    border-radius: 10px;
+    font-size: small;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.removeBtn:active{
+    transform: scale(0.85);
+}

@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 100wh;
+    height: 100vh;
+    background: linear-gradient(to right, #1e0071, rgba(0, 0, 118, 0.57));
+}
+
+.logo img {
+    width: 170px;
+    margin-left: 100px;
+    margin-top: 100px;
+    animation: imgAnimation 2s alternate-reverse ease-in-out infinite;
+}
+
+.texts {
+    color: white;
+    font-size: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-left: 50px;
+    margin-top: 120px;
+    animation: textsInrtoAnimation 0.8s ease-in;
+}
+
+@keyframes textsInrtoAnimation {
+    from{
+        letter-spacing: 20px;
+        transform: translateX(-160px);
+        opacity: 0;
+    }
+    to{
+        letter-spacing: 0;
+        transform: translateX(0px);
+    }
+}
+
+.sliderBtn img {
+    position: absolute;
+    top: 20px;
+    width: 40px;
+    height: 36px;
+    right: 50px;
+    transition: 0.1s;
+}
+
+@keyframes imgAnimation {
+    from {
+        transform: rotate(0deg)
+    }
+
+    to {
+        transform: rotate(360deg)
+    }
+}
+
+.sliderBtn img:hover {
+    filter: opacity(0.5);
+}
+
+.sliderBtn img:active {
+    transform: scale(0.88);
+}
+
+.slider {
+    z-index: 100;
+    width: 350px;
+    height: 97.5%;
+    background-color: #01001B;
+    position: absolute;
+    top: 10px;
+    bottom: 10px;
+    left: 2px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.slider a {
+    background-color: #BE68D4;
+    width: 83%;
+    margin-top: 10px;
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 20px;
+    color: #01001B;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.slider a:hover {
+    transform: scale(1.05);
+    background-color: transparent;
+    color: white;
+    border: 1px solid #BE68D4;
+}
+
+.slideAnimationin {
+    animation: sliderAnimationin 0.5s;
+}
+
+.slideAnimationout {
+    animation: sliderAnimationout 0.5s;
+}
+
+@keyframes sliderAnimationin {
+    0% {
+        left: -1000px;
+    }
+
+    100% {
+        left: 3px;
+    }
+}
+
+@keyframes sliderAnimationout {
+    0% {
+        left: 3px;
+    }
+
+    100% {
+        left: -1000px;
+    }
+}
